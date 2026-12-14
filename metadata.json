@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap - Peer Skill Exchange Platform",
+  "description": "Trade educational skills with peers using time credits instead of money. Includes a live skill marketplace, verified credit wallet ledger, conflict-free booking engine, 2-hour cancellation refunds, and mentor desk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
