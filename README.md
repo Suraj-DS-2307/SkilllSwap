@@ -143,8 +143,8 @@ Switch users from the top bar 🔄
 ## ▶️ How to Run
 
 ```bash
-git clone https://github.com/your-username/skillswap.git
-cd skillswap
+git clone https://github.com/your-username/SkilllSwap.git
+cd SkilllSwap
 # open index.html in your browser
 ```
 
